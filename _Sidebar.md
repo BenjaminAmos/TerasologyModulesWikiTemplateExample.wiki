@@ -3,9 +3,9 @@
 ***
 
 * [User Guide:](User-Guide)
-  * [How to install](User-Guide/How-To-Install)
+  * [How to install](How-To-Install)
   * [Tutorial](User-Guide/Tutorial)
-     * [Instructions](User-Guide/Tutorial/Instructions)
+     * [Instructions](Tutorial-Instructions)
 
 
 ***
