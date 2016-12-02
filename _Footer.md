@@ -1,1 +1,1 @@
-'<style>* { text-align: center; }</style>' [Home](Home) - [User Guide](User-Guide) - [Developer Guide](Developer-Guide)
+[Home](Home) - [User Guide](User-Guide) - [Developer Guide](Developer-Guide)
