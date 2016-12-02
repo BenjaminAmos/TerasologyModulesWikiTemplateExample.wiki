@@ -11,3 +11,4 @@
 ***
 * [Developer Guide](Developer-Guide)
    * [Compilation](Compilation)
+   * [Module API](Module-API)
