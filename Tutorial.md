@@ -3,4 +3,4 @@
 # Tutorial:
 
 ## Steps:
-   * [Instructions](Instructions)
+   * [Instructions](Tutorial-Instructions)
