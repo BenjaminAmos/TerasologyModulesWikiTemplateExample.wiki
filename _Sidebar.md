@@ -2,11 +2,11 @@
 
 ***
 
-* [User Guide:](UserGuide)
-  * [How to install](UserGuide/HowToInstall)
-  * [Tutorial](UserGuide/Tutorial)
-     * [Instructions](UserGuide/Tutorial/Instructions)
+* [User Guide:](User-Guide)
+  * [How to install](User-Guide/How-To-Install)
+  * [Tutorial](Use-rGuide/Tutorial)
+     * [Instructions](User-Guide/Tutorial/Instructions)
 
 
 ***
-* [Developer Guide](DeveloperGuide)
+* [Developer Guide](Developer-Guide)
