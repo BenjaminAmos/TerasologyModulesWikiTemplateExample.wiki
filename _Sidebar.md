@@ -4,7 +4,7 @@
 
 * [User Guide:](User-Guide)
   * [How to install](How-To-Install)
-  * [Tutorial](User-Guide/Tutorial)
+  * [Tutorial](Tutorial)
      * [Instructions](Tutorial-Instructions)
 
 
