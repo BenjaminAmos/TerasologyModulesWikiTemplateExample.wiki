@@ -1,3 +1,3 @@
-## [Home](Home) > [Devloper Guide](Developer-Guide) > [Compilation](Compilation)
+## [Home](Home) > [Developer Guide](Developer-Guide) > [Compilation](Compilation)
 
 # Compilation:
