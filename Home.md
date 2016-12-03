@@ -1,6 +1,6 @@
 ## [Home](Home)
 
-This is the module home page. You should place a description of your module in the text here.
+This is the documentation for the in-game console log tool. The tools allows developers to write messages to the in-game console to be shown when calling the `ShowText` command.
 
 There are three main sections of the wiki:
    * The [User Guide](User-Guide)
