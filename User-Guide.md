@@ -1,5 +1,3 @@
 ## [Home](Home) > [User Guide](User-Guide)
 
-This module is generally for other module developers however it can be used to obtain useful logs when a module fails (if it is using this one for log output).
-
-The tutorial for the module is located [here](Tutorial).
+Ideally, this section should be where all the things that the end user should know go. This could include things such as a list of items or even a survival guide if the module is difficult to use.
