@@ -1,3 +1,6 @@
 ## [Home](Home) > [Developer Guide](Developer-Guide) > [Module API](Module-API)
 
-This is where you can place doumentation for the APIs of you module.
+# Classes:
+   * WikiExampleSystem:
+      * Methods:
+         * AddText(String) Call this to add text to the virtual log
