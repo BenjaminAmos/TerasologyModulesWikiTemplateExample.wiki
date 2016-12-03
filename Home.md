@@ -1,6 +1,6 @@
 ## [Home](Home)
 
-This is the module home page. You should place a description of your module in the text here.
+This module is a standard console debugging tool for in-game use. You give it strings to output when the ShowText command is called and it will output them all at once.
 
 There are three main sections of the wiki:
    * The [User Guide](User-Guide)
