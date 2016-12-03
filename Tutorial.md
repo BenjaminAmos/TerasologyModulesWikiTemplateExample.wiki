@@ -1,6 +1,6 @@
 ## [Home](Home) > [User Guide](User-Guide) > [Tutorial](Tutorial)
 
-Place an introduction for the tutorial here and explain what the end result should be.
+This is the tutorial for the module. It will show you how to obtain the written logs using the in-game console.
 
 ## Steps:
    * [Instructions](Tutorial-Instructions)
