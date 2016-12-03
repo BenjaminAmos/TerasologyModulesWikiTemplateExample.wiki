@@ -1,4 +1,6 @@
-[Home](Home) > [Developer Guide](Developer-Guide) > [Contibuting to the wiki](Contributing-to-the-wiki)
+##[Home](Home) > [Developer Guide](Developer-Guide) > [Contibuting to the wiki](Contributing-to-the-wiki)
+
+# Page requirements:
 
 Every page in this wiki must have a navigation bar added at the top. It follows this convention (Markdown Syntax):
 
