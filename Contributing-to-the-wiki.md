@@ -2,7 +2,7 @@
 
 Every page in this wiki must have a navigation bar added at the top. It follows this convention (Markdown Syntax):
 
-`\[Home](Home) > \[Main Section](Main-Section) > \[Sub Section](Sub-Section) > \[Sub Sub Section](Sub-Sub-Section)`
+`[Home](Home) > [Main Section](Main-Section) > [Sub Section](Sub-Section) > [Sub Sub Section](Sub-Sub-Section)`
 
 Extra sub-sections can be added by simply appending an extra > to the end and then adding you sub-section name. So if you wanted to add a new sub-section under User Guide labeled 'Guide to new blocks', then you would add at the top of the 'Guide to new blocks' page:
 
