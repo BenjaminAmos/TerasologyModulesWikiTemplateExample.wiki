@@ -12,6 +12,7 @@
 * [Developer Guide](Developer-Guide)
    * [Compilation](Compilation)
    * [Module API](Module-API)
+   * [Contributing to this wiki](Wiki-Contribution)
 
 ***
 * [Common Issues](Common-Issues)
