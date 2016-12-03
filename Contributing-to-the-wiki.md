@@ -14,6 +14,3 @@ It would appear like this (do not click! the last link not work):
 ## [Home](Home) > [User Guide](User-Guide) > [Guide to new blocks](Guide-to-new-blocks)
 
 And to add another section underneath that then just append another > and repeat. After this is done you will also have to change the sidebar known to show this new section.
-
-# Content Requirements:
-If you have specific requirements for content on the wiki then you can put them here.
