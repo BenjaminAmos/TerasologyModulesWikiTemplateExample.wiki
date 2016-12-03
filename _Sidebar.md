@@ -10,7 +10,6 @@
 
 ***
 * [Developer Guide](Developer-Guide)
-   * [Compilation](Compilation)
    * [Module API](Module-API)
    * [Contributing to the wiki](Contributing-to-the-wiki)
 
