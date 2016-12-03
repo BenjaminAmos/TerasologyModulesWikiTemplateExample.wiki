@@ -11,3 +11,6 @@ Extra sub-sections can be added by simply appending an extra > to the end and th
 `[Home](Home) > [User Guide](User-Guide) > [Guide to new blocks](Guide-to-new-blocks)`
 
 And to add another section underneath that then just append another > and repeat. After this is done you will also have to change the sidebar known to show this new section.
+
+# Content Requirements:
+If the page makes no sense then it should not be put on the wiki.
