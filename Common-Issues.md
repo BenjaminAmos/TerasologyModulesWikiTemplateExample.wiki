@@ -2,7 +2,7 @@
 
 **Q: What does this do?**
 
-**A: It is a utitity for developers to output a virtual log to the in-game console.**
+**A: It is a utility for developers to output a virtual log to the in-game console.**
 
 **Q: How do I use it?**
 
