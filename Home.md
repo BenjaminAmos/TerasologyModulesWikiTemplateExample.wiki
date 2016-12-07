@@ -1,6 +1,6 @@
 ## [Home](Home)
 
-![A banner could go here](Image)
+![A banner could go here](https://raw.githubusercontent.com/wiki/BenjaminAmos/TerasologyModulesWikiTemplate/Images/ModuleBanner.jpg)
 
 This is the documentation for the in-game console log tool. The tools allows developers to write messages to the in-game console to be shown when calling the `ShowText` command.
 
